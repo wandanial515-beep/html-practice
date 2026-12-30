@@ -1,0 +1,382 @@
+/* 1. PAGE BASE STYLING */
+* {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: #f1f5f9;
+   color: #1e293b;
+   line-height: 1.6;
+}
+
+/* 2. HEADER & NAVIGATION */
+header {
+   background-color: #1e293b;
+   color: #ffffff;
+   text-align: center;
+   padding: 25px 15px;
+}
+
+header h1 {
+   font-size: 28px;
+   margin-bottom: 14px;
+}
+
+nav {
+   display: flex;
+   justify-content: center;
+   gap: 15px;
+}
+
+nav a {
+   background-color: #2563eb;
+   color: #ffffff;
+   text-decoration: none;
+   padding: 6px 14px;
+   border-radius: 4px;
+   font-size: 13px;
+   font-weight: bold;
+   letter-spacing: 0.5px;
+}
+
+nav a:hover,
+nav a.active {
+   background-color: #3b82f6;
+}
+
+/* 3. CONTENT SECTIONS (CARD LAYOUT) */
+section {
+   max-width: 850px;
+   margin: 25px auto;
+   background-color: #ffffff;
+   padding: 28px 32px;
+   border-radius: 8px;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+   color: #1e293b;
+   font-size: 22px;
+   border-bottom: 1px solid #e2e8f0;
+   padding-bottom: 12px;
+   margin-bottom: 20px;
+}
+
+h3 {
+   color: #1e293b;
+   font-size: 16px;
+   margin-top: 20px;
+   margin-bottom: 10px;
+}
+
+p {
+   font-size: 14px;
+   margin-bottom: 10px;
+}
+
+/* 4. HOME PROFILE IMAGE */
+#home img {
+   display: block;
+   margin: 15px auto 20px auto;
+   width: 140px;
+   height: 140px;
+   object-fit: cover;
+   border-radius: 50%;
+   border: 3px solid #2563eb;
+}
+
+/* 5. ACADEMIC BACKGROUND TABLE */
+table {
+   width: 100%;
+   border-collapse: collapse;
+   margin-top: 10px;
+   margin-bottom: 18px;
+   font-size: 14px;
+}
+
+th {
+   background-color: #1e293b;
+   color: #ffffff;
+   text-align: left;
+   padding: 12px 15px;
+   border: 1px solid #334155;
+   font-weight: bold;
+}
+
+td {
+   padding: 12px 15px;
+   border: 1px solid #e2e8f0;
+   color: #334155;
+   vertical-align: middle;
+}
+
+/* 6. LISTS & EXTERNAL LINKS */
+ul {
+   line-height: 1.8;
+   padding-left: 22px;
+   font-size: 14px;
+   color: #334155;
+}
+
+.ext-link {
+   color: #2563eb;
+   font-weight: bold;
+   text-decoration: none;
+}
+
+.ext-link:hover {
+   text-decoration: underline;
+}
+
+/* 7. FOOTER */
+footer {
+   background-color: #1e293b;
+   color: #e2e8f0;
+   text-align: center;
+   padding: 18px;
+   margin-top: 30px;
+   font-size: 13px;
+}
+
+/* 8. FORM STYLING (CONTACT PAGE) */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+}
+
+.btn-submit,
+.btn-reset {
+    margin-top: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: #2563eb;
+    color: #ffffff;
+    margin-right: 8px;
+}
+
+.btn-submit:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-reset {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+.btn-reset:hover {
+    background-color: #475569;
+}
+
+/* 9. JAVASCRIPT FEEDBACK MESSAGES */
+#formMessage {
+    margin-top: 18px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.msg-success {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #22c55e;
+}
+
+.msg-error {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #ef4444;
+}
+
+.container {
+    max-width: 850px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 8. FORM STYLING (CONTACT PAGE) */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+}
+
+#charCount {
+    font-size: 13px;
+    color: #475569;
+    margin-top: 6px;
+}
+
+.btn-submit,
+.btn-reset {
+    margin-top: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: #2563eb;
+    color: #ffffff;
+    margin-right: 8px;
+}
+
+.btn-submit:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-reset {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+.btn-reset:hover {
+    background-color: #475569;
+}
+
+/* 9. JAVASCRIPT FEEDBACK MESSAGES */
+#formMessage {
+    margin-top: 18px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.msg-success {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #22c55e;
+}
+
+.msg-error {
+    padding: 12px 15px;
+    border-radius: 5px;
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #ef4444;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.gallery-item {
+  margin: 0;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.gallery-item figcaption {
+  padding: 14px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  text-align: center;
+  background: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
